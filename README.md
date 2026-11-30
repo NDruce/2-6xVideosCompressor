@@ -2,9 +2,15 @@
 Lossless ~2x videos compressor for .mp4 &amp; .mov videos.
 Was made for myself, but I want to share it for everyone.
 
+---
+
 This script utiziling GPU (tested on NVIDIA only). 
+
 CPU version is also exist, but may be released later.
+
 For now you can check the code about how to switch to CPU.
+
+---
 
 ## How to use it
 1. Download files from this repository to any folder, e.g. `2xVideoCompressor`
@@ -20,4 +26,4 @@ For now you can check the code about how to switch to CPU.
 
 ---
 
-Working only on Windows. ffmpeg must be installed (I was installed it via `winget`).
+Working only on Windows. `ffmpeg` must be installed (I was installed it via `winget`).

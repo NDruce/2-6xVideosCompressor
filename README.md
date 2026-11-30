@@ -9,9 +9,9 @@ Lossless ~2x videos compressor for .mp4 &amp; .mov videos
 
 - Converted videos will be placed to `out` folder near the `src` with preserving your structure
 - No any file will break, you can corrupt the process any time you want, not finished videos will be removed from `out` folder in next run of the script and recompress again
-- Successfully converted source videos will be kept inside `_success` subfolder inside `src`, so you should delete them manually (and compare if you want to check the quality of result)
+- Successfully converted source videos will be kept inside `_success` subfolder inside `src`, so you should delete them manually (and compare if you want to check the quality of result). `_success` folder is not scannable inside `src` for gathering videos to compress
 - Compressed files will have ` --` suffix in their name so you know those files were compressed
-- Recompression (advanced usage) is allowed with special flag, just check the scripts code and how it works, but in most of cases this is not needed, so I have no time for instructions here
+- Recompression of already compressed videos (advanced usage) is allowed with special flag, just check the scripts code and how it works, but in most cases this is not needed, so I have no time for instructions here about this one feature
 
 ---
 

@@ -1,2 +1,3 @@
 # 2xVideosCompressor
-For .mp4 &amp; .mov videos #Windows #ffmpeg
+For .mp4 &amp; .mov videos
+#Windows #ffmpeg

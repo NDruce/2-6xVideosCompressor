@@ -1,3 +1,18 @@
 # 2xVideosCompressor
-For .mp4 &amp; .mov videos
-#Windows #ffmpeg
+Lossless ~2x videos compressor for .mp4 &amp; .mov videos
+
+## How to use it
+1. Download files from this repository to any folder, e.g. `2xVideoCompressor`
+2. Create subfolder named `src` inside it
+3. Put the videos inside it (in format `.mp4` or `.mov`, case of extension is not sensitive) you want to compress
+4. Run `!!! run_compress.bat` and just wait (or spectate the result)
+
+- Converted videos will be placed to `out` folder near the `src` with preserving your structure
+- No any file will break
+- Successfully converted source videos will be kept inside `_success` subfolder inside `src`, so you should delete them manually (and compare if you want to check the quality of result)
+- Compressed files will have ` --` suffix in their name so you know those files were compressed
+- Recompression (advanced usage) is allowed with special flag, just check the scripts code and how it works, but in most of cases this is not needed, so I have no time for instructions here
+
+---
+
+Working only on Windows. ffmpeg must be installed (I was installed it via `winget`).

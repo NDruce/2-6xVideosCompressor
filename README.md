@@ -1,5 +1,5 @@
-# 2xVideosCompressor
-Lossless ~2x videos compressor for .mp4 &amp; .mov videos.
+# 2-6xVideosCompressor
+Lossless ~2-6x videos compressor for .mp4 &amp; .mov videos.
 Was made for myself, but I want to share it for everyone.
 
 ---
@@ -13,7 +13,7 @@ For now you can check the code about how to switch to CPU.
 ---
 
 ## How to use it
-1. Download files from this repository to any folder, e.g. `2xVideoCompressor`
+1. Download files from this repository to any folder, e.g. `2-6xVideoCompressor`
 2. Create subfolder named `src` inside it
 3. Put the videos inside it (in formats `.mp4` and/or `.mov`, letter-case of extensions is not matter) you want to compress
 4. Run `!!! run_compress.bat` and just wait (or spectate the result)
